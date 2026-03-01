@@ -1,0 +1,22 @@
+.categories {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 60px 10%;
+  background: #000;
+}
+.cat-card {
+  position: relative;
+  height: 350px;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 2px solid #ffb800;
+}
+.cat-card img { width: 100%; height: 100%; object-fit: cover; opacity: 0.7; }
+.cat-info {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+}
+.cat-info h3 { color: #ffb800; font-size: 24px; font-weight: 700; }

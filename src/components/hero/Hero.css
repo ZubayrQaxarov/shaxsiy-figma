@@ -1,0 +1,59 @@
+.hero {
+  background-color: #0d0d0d;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  padding: 0 10%;
+  color: white;
+  gap: 30px;
+}
+.hero-content { flex: 1; }
+.hero-content h4 { color: #ffb800; font-family: 'Dancing Script', cursive; font-size: 28px; margin-bottom: 10px; }
+.hero-content h1 { font-size: 60px; line-height: 1.1; margin-bottom: 20px; font-weight: 800; }
+.hero-content p { color: #ccc; margin-bottom: 30px; font-size: 18px; max-width: 500px; }
+.hero-btns { display: flex; gap: 20px; }
+.hero-image { flex: 1; display: flex; justify-content: flex-end; }
+.hero-image img { width: 100%; max-width: 550px; object-fit: contain; }
+
+
+.hero-btns {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+
+.btn-primary {
+  background-color: #ff3d47; 
+  color: #ffffff;
+  padding: 16px 35px;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgba(255, 61, 71, 0.2);
+}
+
+
+
+
+.btn-secondary {
+  background-color: transparent;
+  color: #ffffff;
+  padding: 16px 35px;
+  border: 2px solid #ffffff;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
